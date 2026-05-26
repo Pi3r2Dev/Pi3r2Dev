@@ -1,16 +1,14 @@
-## Hi there 👋
+## Pierre Legrand — Consultant IA & Transformation Digitale pour PME
 
-<!--
-**Pi3r2Dev/Pi3r2Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+J'accompagne les dirigeants de PME françaises (BTP, immobilier, industrie,
+services) à intégrer l'IA générative dans leurs opérations — sans jargon,
+avec des résultats chiffrés. Méthode 360° en 4 piliers : technique, processus,
+humain, stratégique.
 
-Here are some ideas to get you started:
+🔗 **augmenter.pro** · [Profil & parcours](https://augmenter.pro/auteur/pierre-legrand)
+📍 Présentiel Yvelines (78) & Val d'Oise (95) · visio partout en France
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Sur le web
+- 📝 [Articles & guides IA pour PME](https://augmenter.pro/blog)
+- 💼 [LinkedIn](https://www.linkedin.com/in/legrand-pierre/)
+- 🐦 [X / Twitter](https://x.com/Pi3r2Dev)
